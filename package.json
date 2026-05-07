@@ -1,0 +1,8 @@
+{
+  "name": "threads-clone",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "private": true
+}
